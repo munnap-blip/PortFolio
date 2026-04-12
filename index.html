@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Arindam Saikia | Portfolio</title>
 
-
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 
 <style>
@@ -49,7 +48,7 @@ color:#fff;
 text-decoration:none;
 }
 
-/* HERO */
+/* HERO WITH BACKGROUND IMAGE */
 .hero{
 height:100vh;
 display:flex;
@@ -58,8 +57,17 @@ justify-content:center;
 text-align:center;
 flex-direction:column;
 padding-top:80px;
+
+/* BACKGROUND IMAGE */
+background: linear-gradient(rgba(11,18,32,0.8), rgba(11,18,32,0.9)),
+url('https://images.unsplash.com/photo-1498050108023-c5249f4df085');
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
 }
 
+/* PROFILE IMAGE */
 .profile-img{
 width:150px;
 height:150px;
@@ -75,7 +83,7 @@ font-size:2.5rem;
 
 .hero p{
 margin:10px 0;
-color:#94a3b8;
+color:#cbd5f5;
 max-width:700px;
 }
 
@@ -147,30 +155,27 @@ background:#0f172a;
 <!-- HERO -->
 <section class="hero" id="home">
 
-<img src="Pic_Portfolio.jpg" class="profile-img">
+<img src="https://via.placeholder.com/150" class="profile-img">
 
 <h1>Arindam Saikia</h1>
 <p><b>Senior Program Manager | Digital Transformation | Cross-Functional Delivery</b></p>
 
 <p>
 Results-driven Program Manager with MBA and Lean Six Sigma Green Belt, 
-specializing in digital platforms, cloud migrations, and large-scale program delivery. 
-Proven track record of 10,000+ hours efficiency gains and 10–20% process improvements.
+specializing in digital platforms, cloud migrations, and large-scale program delivery.
 </p>
+
+<button class="btn">View Work</button>
 
 </section>
 
 <!-- ABOUT -->
 <section id="about">
 <h2 class="title">About Me</h2>
-
 <p>
-MBA graduate from Southern Methodist University with 6+ years of experience leading 
-complex, cross-functional programs across finance, cloud platforms, and operations. 
-Expert in translating strategy into execution through strong stakeholder alignment, 
-risk governance, and KPI-driven decision making.
+MBA graduate with 6+ years of experience leading complex, cross-functional programs 
+across finance, cloud platforms, and operations.
 </p>
-
 </section>
 
 <!-- EXPERIENCE -->
@@ -178,90 +183,37 @@ risk governance, and KPI-driven decision making.
 <h2 class="title">Professional Experience</h2>
 
 <div class="card">
-<h3>Finance & Strategy Program Consultant (Intern)</h3>
-<p>SMU Cox – Spears Institute | Feb 2025 – May 2025</p>
-<p>
-Managed end-to-end project delivery for startups, built execution roadmaps, 
-aligned milestones with fundraising, and developed financial forecasting models.
-</p>
+<h3>Finance & Strategy Program Consultant</h3>
+<p>SMU Cox | 2025</p>
 </div>
 
 <div class="card">
-<h3>Associate Content Researcher – Product Owner / Program Manager</h3>
-<p>Morningstar | Nov 2022 – Apr 2024</p>
-<p>
-Led enterprise cloud migration program delivering 6,000+ hours efficiency gains. 
-Managed roadmap, backlog, and release cycles across multiple data products.
-</p>
-</div>
-
-<div class="card">
-<h3>Senior Data Research Analyst</h3>
-<p>Morningstar | Jul 2022 – Oct 2022</p>
-<p>
-Reduced escalations by 20% and mentored analysts, improving QA governance.
-</p>
-</div>
-
-<div class="card">
-<h3>Data Research Analyst</h3>
-<p>Morningstar | Nov 2020 – Jun 2022</p>
-<p>
-Managed ESG workflows with 99%+ accuracy and led automation initiatives.
-</p>
-</div>
-
-<div class="card">
-<h3>Manager – Service & Operations</h3>
-<p>Garuda Power Pvt. Ltd. | Jul 2017 – May 2020</p>
-<p>
-Led O&M programs achieving 99% uptime, managed teams, and implemented preventive maintenance systems.
-</p>
+<h3>Program Manager / Product Owner</h3>
+<p>Morningstar | 2022–2024</p>
 </div>
 
 </section>
 
 <!-- PROJECTS -->
 <section id="projects">
-<h2 class="title">Key Projects</h2>
+<h2 class="title">Projects</h2>
 
 <div class="grid">
-
 <div class="card">
-<h3>Market Entry Strategy – Germany</h3>
-<p>
-Designed lead scoring and funnel strategy for HR tech firm improving acquisition and ROI.
-</p>
+<h3>Market Entry Strategy</h3>
 </div>
 
 <div class="card">
-<h3>Venture Capital Due Diligence</h3>
-<p>
-Built $100K financial model and analyzed growth strategy for Series A cybersecurity startup.
-</p>
+<h3>Venture Capital Analysis</h3>
 </div>
-
 </div>
 
 </section>
 
 <!-- SKILLS -->
 <section id="skills">
-<h2 class="title">Skills & Tools</h2>
-
-<p>
-Program Management • Agile/Scrum/SAFe • Roadmaps • KPI Design • Risk Management • 
-Cloud Migrations • Stakeholder Management • Change Management • UAT • SLA Governance
-</p>
-
-<p>
-<b>Tools:</b> Jira, Asana, Confluence, MS Project, Tableau, Power BI, SQL, Advanced Excel
-</p>
-
-<p>
-<b>Certifications:</b> Lean Six Sigma Green Belt, Operations Management, Machine Learning, PMP (In Progress)
-</p>
-
+<h2 class="title">Skills</h2>
+<p>Program Management • Agile • Cloud • KPI Design • Stakeholder Management</p>
 </section>
 
 <!-- CONTACT -->
@@ -269,17 +221,14 @@ Cloud Migrations • Stakeholder Management • Change Management • UAT • SL
 <h2 class="title">Contact</h2>
 
 <div class="contact">
-<p>📍 Dallas, TX (Open to Relocation)</p>
-<p>📞 (469) 755-6115</p>
 <p>📧 arindamsaikia45@gmail.com</p>
-<p>🔗 linkedin.com/in/arindamsaikia</p>
-<p>💻 github.com/ArindamSaikia9</p>
+<p>📍 Dallas, TX</p>
 </div>
 
 </section>
 
 <footer>
-<p>© 2026 Arindam Saikia | All Rights Reserved</p>
+<p>© 2026 Arindam Saikia</p>
 </footer>
 
 </body>
