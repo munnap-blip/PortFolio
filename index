@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0b1220;
+color:#fff;
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 10%;
+background:#0f172a;
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+}
+
+nav h1{
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+flex-direction:column;
+}
+
+/* PROFILE IMAGE */
+.profile-img{
+width:150px;
+height:150px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:20px;
+border:3px solid #38bdf8;
+}
+
+.hero h1{
+font-size:3rem;
+}
+
+.hero p{
+margin:15px 0;
+color:#94a3b8;
+}
+
+.btn{
+padding:10px 20px;
+background:#38bdf8;
+border:none;
+cursor:pointer;
+color:#000;
+font-weight:600;
+border-radius:5px;
+}
+
+/* SECTION */
+section{
+padding:80px 10%;
+}
+
+.title{
+font-size:2rem;
+margin-bottom:20px;
+}
+
+/* SERVICES */
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#0f172a;
+padding:20px;
+border-radius:10px;
+}
+
+/* PORTFOLIO */
+.portfolio{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.portfolio img{
+width:100%;
+border-radius:10px;
+}
+
+/* CONTACT */
+.contact input, .contact textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:none;
+border-radius:5px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#0f172a;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<h1>YourName</h1>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#portfolio">Work</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+<!-- PROFILE IMAGE -->
+<img src="https://via.placeholder.com/150" alt="Profile" class="profile-img">
+
+<h1>I Build Modern Websites</h1>
+<p>Clean, Scalable & High-Performance Web Solutions</p>
+<button class="btn">View Work</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2 class="title">About Me</h2>
+<p>
+I am a developer specializing in building modern, responsive, and scalable applications.
+Focused on delivering real business value through technology.
+</p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2 class="title">Services</h2>
+<div class="services">
+
+<div class="card">
+<h3>Web Development</h3>
+<p>Modern responsive websites using latest technologies.</p>
+</div>
+
+<div class="card">
+<h3>AI Solutions</h3>
+<p>End-to-end machine learning systems and automation.</p>
+</div>
+
+<div class="card">
+<h3>Data Engineering</h3>
+<p>Scalable pipelines and real-time data systems.</p>
+</div>
+
+</div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+<h2 class="title">Projects</h2>
+<div class="portfolio">
+
+<img src="https://via.placeholder.com/400" />
+<img src="https://via.placeholder.com/400" />
+<img src="https://via.placeholder.com/400" />
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2 class="title">Contact</h2>
+
+<div class="contact">
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Email">
+<textarea rows="5" placeholder="Message"></textarea>
+<button class="btn">Send Message</button>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Your Name | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
