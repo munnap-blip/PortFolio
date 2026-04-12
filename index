@@ -156,7 +156,7 @@ background:#0f172a;
 <section class="hero" id="home">
 
 <!-- PROFILE IMAGE -->
-<img src="https://via.placeholder.com/150" alt="Profile" class="profile-img">
+<img src="Pic_Portfolio.jpg" alt="Profile" class="profile-img">
 
 <h1>I Build Modern Websites</h1>
 <p>Clean, Scalable & High-Performance Web Solutions</p>
