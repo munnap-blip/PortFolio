@@ -8,131 +8,71 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 
 <style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Poppins',sans-serif;
-}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth}
+body{background:#0b1220;color:#fff;line-height:1.6}
 
-body{
-background:#0b1220;
-color:#fff;
-}
-
-/* NAVBAR */
+/* NAV */
 nav{
-display:flex;
-justify-content:space-between;
-padding:20px 10%;
-background:#0f172a;
-position:fixed;
-width:100%;
-top:0;
-z-index:1000;
+position:fixed;top:0;width:100%;
+display:flex;justify-content:space-between;align-items:center;
+padding:15px 8%;
+background:rgba(15,23,42,0.7);
+backdrop-filter:blur(10px);
+z-index:1000
 }
-
-nav h1{
-color:#38bdf8;
-font-size:20px;
-}
-
-nav ul{
-display:flex;
-gap:20px;
-list-style:none;
-}
-
-nav a{
-color:#fff;
-text-decoration:none;
-}
+nav h1{color:#38bdf8;font-size:20px}
+nav ul{display:flex;gap:20px;list-style:none}
+nav a{color:#fff;text-decoration:none;font-size:14px}
+nav a:hover{color:#38bdf8}
 
 /* HERO */
 .hero{
 height:100vh;
-display:flex;
-align-items:center;
-justify-content:center;
-text-align:center;
-flex-direction:column;
-padding-top:80px;
-
-background: linear-gradient(rgba(11,18,32,0.85), rgba(11,18,32,0.95)),
-url('backgroud_image.avif');
-
-background-size:cover;
-background-position:center;
+display:flex;flex-direction:column;align-items:center;justify-content:center;
+text-align:center;padding:80px 20px;
+background:linear-gradient(rgba(11,18,32,.85),rgba(11,18,32,.95)),url('backgroud_image.avif');
+background-size:cover;background-position:center
 }
-
-/* PROFILE IMAGE */
 .profile-img{
-width:150px;
-height:150px;
-border-radius:50%;
-object-fit:cover;
-margin-bottom:20px;
-border:3px solid #38bdf8;
+width:160px;height:160px;border-radius:50%;
+object-fit:cover;margin-bottom:20px;
+border:4px solid #38bdf8
 }
-
-.hero h1{
-font-size:2.5rem;
-}
-
-.hero p{
-margin:10px 0;
-color:#cbd5f5;
-max-width:900px;
-}
+.hero h1{font-size:2.7rem}
+.hero p{max-width:900px;color:#cbd5f5;margin-top:10px}
 
 /* SECTION */
-section{
-padding:80px 10%;
-}
-
+section{padding:80px 8%}
 .title{
-font-size:2rem;
-margin-bottom:20px;
-color:#38bdf8;
+font-size:2rem;margin-bottom:25px;
+color:#38bdf8;border-left:4px solid #38bdf8;padding-left:10px
 }
 
 /* CARD */
 .card{
 background:#0f172a;
-padding:20px;
-border-radius:10px;
-margin-bottom:20px;
+padding:20px;border-radius:10px;margin-bottom:20px;
+border:1px solid rgba(255,255,255,0.05)
 }
-
-.card ul{
-padding-left:20px;
-margin-top:10px;
-}
+.card h3{margin-bottom:5px}
+.card p{color:#94a3b8;font-size:14px}
+.card ul{padding-left:18px;margin-top:10px}
+.card li{margin-bottom:6px;color:#cbd5f5;font-size:14px}
 
 /* GRID */
-.grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
-gap:20px;
-}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
 
 /* CONTACT */
-.contact p{
-margin:8px 0;
-color:#94a3b8;
-}
+.contact{background:#0f172a;padding:20px;border-radius:10px}
+.contact p{margin:8px 0;color:#cbd5f5}
 
-footer{
-text-align:center;
-padding:20px;
-background:#0f172a;
-}
+/* FOOTER */
+footer{text-align:center;padding:20px;background:#0f172a;color:#94a3b8}
 </style>
 </head>
 
 <body>
 
-<!-- NAVBAR -->
 <nav>
 <h1>Arindam Saikia</h1>
 <ul>
@@ -146,59 +86,32 @@ background:#0f172a;
 </ul>
 </nav>
 
-<!-- HERO -->
 <section class="hero" id="home">
-
 <img src="Pic_Portfolio.jpg" class="profile-img">
-
 <h1>Arindam Saikia</h1>
 <p><b>Senior Program Manager | Digital Transformation | Cross-Functional Delivery</b></p>
-
-<p>
-Results-driven Program Manager with an MBA, Lean Six Sigma Green Belt, and 6+ years leading complex, cross-functional programs across digital platforms, cloud migrations, and mission-critical operations.
-</p>
-
-<p>
-Proven expertise in full program lifecycle management—scope definition, backlog prioritization, risk governance, stakeholder alignment, and on-time delivery. Track record of translating strategic vision into measurable operational outcomes, driving 10,000+ hours in efficiency gains and 10–20% process improvements across globally distributed teams.
-</p>
-
+<p>Results-driven Program Manager with an MBA, Lean Six Sigma Green Belt, and 6+ years leading complex, cross-functional programs across digital platforms, cloud migrations, and mission-critical operations.</p>
+<p>Proven expertise in full program lifecycle management—scope definition, backlog prioritization, risk governance, stakeholder alignment, and on-time delivery. Track record of translating strategic vision into measurable operational outcomes, driving 10,000+ hours in efficiency gains and 10–20% process improvements across globally distributed teams.</p>
 </section>
 
-<!-- ABOUT -->
 <section id="about">
 <h2 class="title">About Me</h2>
-
-<p>
-MBA (Finance) candidate at Southern Methodist University with strong experience in program management, digital transformation, and cross-functional delivery. Skilled at aligning business strategy with execution across cloud platforms, financial modeling, and operational governance frameworks.
-</p>
-
+<p>MBA (Finance) candidate at Southern Methodist University with expertise in program management, cloud transformation, financial modeling, and KPI-driven governance frameworks.</p>
 </section>
 
-<!-- SKILLS -->
 <section id="skills">
 <h2 class="title">Core Competencies</h2>
-
-<p>
-Program Lifecycle Management • Agile / Scrum / SAFe • Roadmap Planning • Backlog Grooming & Prioritization • UAT & Release Management • Risk & Dependency Management • Stakeholder Governance & Executive Reporting • Cloud Platform Migrations • KPI Framework Design • Change Management • Cross-Functional Team Leadership • SLA Oversight • Root Cause Analysis • Vendor Coordination • Resource Planning
-</p>
-
-<p>
-<b>Tools:</b> Jira • Asana • Confluence • MS Project • Tableau • Power BI • SQL • Excel (Advanced)
-</p>
-
-<p>
-<b>Certifications:</b> Lean Six Sigma Green Belt (SSAA) • Operations Management (Jack Welch) • Machine Learning (NIELITS) • PMP (In Progress)
-</p>
-
+<p>Program Lifecycle Management • Agile / Scrum / SAFe • Roadmap Planning • Backlog Grooming & Prioritization • UAT & Release Management • Risk & Dependency Management • Stakeholder Governance & Executive Reporting • Cloud Platform Migrations • KPI Framework Design • Change Management • Cross-Functional Team Leadership • SLA Oversight • Root Cause Analysis • Vendor Coordination • Resource Planning</p>
+<p><b>Tools:</b> Jira • Asana • Confluence • MS Project • Tableau • Power BI • SQL • Excel (Advanced)</p>
+<p><b>Certifications:</b> Lean Six Sigma Green Belt (SSAA) • Operations Management (Jack Welch) • Machine Learning (NIELITS) • PMP (In Progress)</p>
 </section>
 
-<!-- EXPERIENCE -->
 <section id="experience">
 <h2 class="title">Professional Experience</h2>
 
 <div class="card">
 <h3>Finance & Strategy Program Consultant (Intern)</h3>
-<p>SMU Cox – William S. Spears Institute for Entrepreneurial Leadership | Dallas, TX | Feb 2025 – May 2025</p>
+<p>SMU Cox – William S. Spears Institute | Dallas, TX | Feb 2025 – May 2025</p>
 <ul>
 <li>Managed end-to-end project delivery for early-stage founders: defined scope, built execution roadmaps, and aligned product milestones with fundraising and GTM timelines.</li>
 <li>Translated complex financial and market analyses into structured project plans, coordinating stakeholder alignment across scope, priorities, and resource allocation to support capital raises.</li>
@@ -211,7 +124,7 @@ Program Lifecycle Management • Agile / Scrum / SAFe • Roadmap Planning • B
 <p>Morningstar | Navi Mumbai, MH | Nov 2022 – Apr 2024</p>
 <ul>
 <li>Owned end-to-end program delivery for enterprise-wide migration to cloud-based ML platform, realizing 6,000+ hours in annual efficiency gains.</li>
-<li>Managed full program scope, roadmap planning, backlog prioritization, and release management across 3 internal data products simultaneously.</li>
+<li>Managed full program scope, roadmap planning, backlog prioritization, and release management across 3 internal data products.</li>
 <li>Orchestrated cross-functional delivery across Product, Engineering, QA, Data Science, and Operations.</li>
 <li>Designed KPI governance framework spanning 100+ workflows and 200+ users, achieving 10–12% efficiency improvement.</li>
 <li>Directed UAT execution with zero post-release defects.</li>
@@ -253,33 +166,25 @@ Program Lifecycle Management • Agile / Scrum / SAFe • Roadmap Planning • B
 
 </section>
 
-<!-- PROJECTS -->
 <section id="projects">
 <h2 class="title">Key Projects</h2>
-
 <div class="grid">
 
 <div class="card">
 <h3>Global Leadership Program – Market Entry Strategy (2024)</h3>
 <p>SMU Cox School of Business</p>
-<p>
-Advised European HR tech company on Germany market entry. Designed lead scoring models, multi-stage funnel strategy (TOFU–MOFU–BOFU), and aligned recommendations with ROI and sales readiness.
-</p>
+<p>Advised European HR tech company on Germany market entry. Designed firmographic, behavioral, and demographic lead scoring models and multi-stage funnel strategy (TOFU–MOFU–BOFU) aligned with ROI and sales readiness.</p>
 </div>
 
 <div class="card">
 <h3>Venture Capital Practicum – Series A Due Diligence (2024)</h3>
 <p>SMU Cox School of Business</p>
-<p>
-Conducted due diligence on cybersecurity startup. Built $100K financial model, analyzed growth scenarios, and contributed to investment memo for SMU Venture Fund.
-</p>
+<p>Conducted due diligence on cybersecurity startup, built $100K financial model, analyzed growth scenarios, and contributed to investment memo presented to the SMU Venture Fund.</p>
 </div>
 
 </div>
-
 </section>
 
-<!-- EDUCATION -->
 <section id="education">
 <h2 class="title">Education</h2>
 
@@ -295,10 +200,8 @@ Conducted due diligence on cybersecurity startup. Built $100K financial model, a
 
 </section>
 
-<!-- CONTACT -->
 <section id="contact">
 <h2 class="title">Contact</h2>
-
 <div class="contact">
 <p>📍 Dallas, TX (Open to Relocation)</p>
 <p>📞 (469) 755-6115</p>
@@ -306,7 +209,6 @@ Conducted due diligence on cybersecurity startup. Built $100K financial model, a
 <p>🔗 linkedin.com/in/arindamsaikia</p>
 <p>💻 github.com/ArindamSaikia9</p>
 </div>
-
 </section>
 
 <footer>
